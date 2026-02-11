@@ -1,0 +1,5 @@
+{
+  "name": "Rithwic's Rag Agent",
+  "description": "A high-performance RAG (Retrieval-Augmented Generation) agent that allows users to upload documents and chat with them. Featuring a subscription-based model for 1 Rupee per day.",
+  "requestFramePermissions": []
+}
